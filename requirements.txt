@@ -1,0 +1,10 @@
+flask
+flask-cors
+numpy
+scikit-learn
+opencv-python
+Pillow
+tensorflow
+keras-facenet
+mtcnn
+pickle5
